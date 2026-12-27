@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Daily Cooking",
+    "slug": "daily-cooking",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/chef-logo.png",
+    "scheme": "dailycooking",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FBF7EE",
+        "foregroundImage": "./assets/images/chef-logo-foreground.png",
+        "monochromeImage": "./assets/images/chef-logo-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/chef-logo.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/chef-logo.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#FBF7EE"
+        }
+      ],
+      "expo-secure-store",
+      "expo-video",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Izinkan Daily Cooking mengakses galeri foto dan video untuk melampirkan media resep.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
